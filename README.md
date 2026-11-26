@@ -7,3 +7,4 @@
 <img width="1920" height="1032" alt="螢幕擷取畫面 2026-10-29 115959" src="https://github.com/user-attachments/assets/674bb98c-29db-48ac-908b-fac578f6c691" />
 <img width="1920" height="1032" alt="螢幕擷取畫面 2026-11-12 113636" src="https://github.com/user-attachments/assets/efb96681-3970-417c-b681-b4b50f801e06" />
 <img width="1920" height="1080" alt="螢幕擷取畫面 2026-11-12 114229" src="https://github.com/user-attachments/assets/1ea6652b-d122-461c-a956-23ac61a5b9b6" />
+<img width="1920" height="1080" alt="螢幕擷取畫面 2026-11-26 114036" src="https://github.com/user-attachments/assets/a963c32b-c247-41b0-a2c7-68cfcc5ee3d4" />
